@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #FF9A00 20%, #FE00FF 100%);
+    
+    color: white;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    height: 400px;
+    width: 300px;
+    
+    background: linear-gradient(30deg, #CD006A 70%, #FF4DA9);
+    
+    border: 1px solid #DF00FFCF;
+    border-radius: 10px;
+    
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    
+    .header{
+         h1 {
+             font-size: 25px;
+             font-family: 'Zalando Sans Expanded', serif;
+             
+             font-weight: 800;
+             
+             margin-top: 10px;
+            margin-bottom: 10px;
+        
+            color: #f2f2f2;
+            
+            text-shadow: 0px 0px 4px #fff;
+         }
+    }
+    
+    .inputs {
+        color: white;
+        
+        input {
+          margin-bottom: 30px;
+            
+          display: flex;
+          justify-self: center;
+            
+          border: none;
+          border-bottom: 2px solid #ff66cc;
+          background: transparent;
+          outline: none;
+          color: white;
+          padding: 8px;
+          font-size: 15px;
+          transition: border-color 0.3s;
+        }
+        
+        input:focus {
+          border-bottom: 2px solid #00ffff;
+          
+          background: transparent;
+        }
+
+        input::placeholder {
+          color: #ffb3ff;
+        }
+    }
+    
+    .btn {
+        
+        button {
+          -webkit-tap-highlight-color: transparent;
+            
+          background: linear-gradient(90deg, #ff0099, #ff6600);
+          color: white;
+          border: none;
+          border-radius: 10px;
+          padding: 12px 20px;
+          font-size: 15px;
+          font-weight: bold;
+          cursor: pointer;
+          box-shadow: 0 0 10px rgba(255, 0, 150, 0.5);
+          transition: transform 0.2s, box-shadow 0.2s;
+          
+          margin-top: 35px;
+        }
+        
+        button:hover {
+          transform: scale(1.05);
+          box-shadow: 0 0 15px rgba(255, 0, 150, 0.8);
+        }
+    }
+}
